@@ -1,0 +1,11 @@
+{
+  "web_root": "/mnt/data/student-grade-calculator/student-grade-calculator",
+  "pages_count": 1,
+  "css_count": 1,
+  "js_count": 1,
+  "detected_dependencies": {
+    "jQuery": [
+      "https://code.jquery.com/jquery-3.7.1.min.js"
+    ]
+  }
+}

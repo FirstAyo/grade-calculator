@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Student Grade Calculator (SGC)</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+  <meta name="description" content="Calculate total, percentage, grade, and pass/fail from multiple subjects." />
+</head>
+<body>
+  <div class="wrap">
+    <header class="header">
+      <h1>Student Grade Calculator</h1>
+      <p class="sub">HTML • CSS • JavaScript/jQuery &mdash; Last Updated: <strong>28 Jun, 2025</strong></p>
+    </header>
+
+    <main class="card">
+      <section class="inputs">
+        <div class="toolbar">
+          <button id="addRow" class="btn">+ Add Subject</button>
+          <button id="resetForm" class="btn ghost">Reset</button>
+        </div>
+
+        <form id="gradeForm" novalidate>
+          <div class="grid header-row">
+            <span>Subject</span>
+            <span>Marks Obtained</span>
+            <span>Max Marks</span>
+            <span></span>
+          </div>
+          <div id="rows"></div>
+        </form>
+
+        <div class="actions">
+          <button id="calcBtn" class="btn primary">Calculate</button>
+        </div>
+      </section>
+
+      <section class="results" id="results" aria-live="polite" hidden>
+        <h2>Results</h2>
+        <div class="stats">
+          <div class="kv"><span>Total Obtained</span><b id="totalObt">0</b></div>
+          <div class="kv"><span>Total Maximum</span><b id="totalMax">0</b></div>
+          <div class="kv"><span>Percentage</span><b id="pct">0%</b></div>
+          <div class="kv"><span>Grade</span><b id="grade">-</b></div>
+          <div class="kv"><span>Status</span><b id="status" class="pill">-</b></div>
+        </div>
+        <p class="note">
+          <strong>Formula:</strong> percentage = (marks obtained / total marks) × 100
+        </p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Tip: Enter each subject's obtained marks and its maximum. Use the + button to add more subjects.</p>
+    </footer>
+  </div>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+          integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo="
+          crossorigin="anonymous"></script>
+  <!-- App -->
+  <script src="assets/app.js"></script>
+</body>
+</html>
